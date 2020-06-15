@@ -2,9 +2,9 @@
 
 * ### Team Lead - Colton Wilmouth
 Day one - Work with Front End Lead to establish design and basic splash page/session modal layout.
-Day two -
-Day three -
-Day four -
+Day two - 
+Day three - Aws setup
+Day four - 
 Day five -
 
 * ### Frontend Lead - Carl Godlewski
