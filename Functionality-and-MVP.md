@@ -1,5 +1,7 @@
 # Functionality and MVP
 
+#### User Authentication
+
 #### Implementation of Google maps api
 * Users will be able to see a map centered on their location.
 * Users will be able to map out a route for their trip.
