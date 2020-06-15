@@ -5,6 +5,8 @@
 
 <img width="718" alt="Screen Shot 2020-06-15 at 3 53 21 PM" src="https://user-images.githubusercontent.com/35855017/84699973-741b9380-af20-11ea-828e-f115158ca2c8.png">
 
+<img width="725" alt="Screen Shot 2020-06-15 at 3 57 08 PM" src="https://user-images.githubusercontent.com/35855017/84700274-e1c7bf80-af20-11ea-9435-2bb72d74016c.png">
+
 <img width="710" alt="Screen Shot 2020-06-15 at 3 53 33 PM" src="https://user-images.githubusercontent.com/35855017/84700006-7da4fb80-af20-11ea-8f0a-aaae3f91c282.png">
 
 
