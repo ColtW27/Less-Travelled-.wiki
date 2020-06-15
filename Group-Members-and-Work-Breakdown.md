@@ -1,7 +1,7 @@
 # Group Members and Work Breakdown
 
 * ### Team Lead - Colton Wilmouth
-Day one -
+Day one - Work with Front End Lead to establish design and basic splash page/session modal layout.
 Day two -
 Day three -
 Day four -
