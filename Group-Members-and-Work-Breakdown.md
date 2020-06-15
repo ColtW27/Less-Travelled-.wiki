@@ -2,17 +2,17 @@
 
 * ### Team Lead - Colton Wilmouth
 Day one - Work with Front End Lead to establish design and basic splash page/session modal layout.
-Day two - 
-Day three - Aws setup
-Day four - 
-Day five -
+Day two - Aws setup
+Day three - Heroku hosting? Seed Data (all members will contribute)
+Day four - Styling help front end.
+Day five - Last minute bug fixes
 
 * ### Frontend Lead - Carl Godlewski
-Day one - Main page basic component layout( Header, footers, content)
+Day one - Main page basic component layout( Header, navbar, main content, footer)
 Day two -  Attractions index page
-Day three - Attraction
-Day four -
-Day five -
+Day three - Google Map location/ pins 
+Day four - Reviews
+Day five - Last minute bug fixes.
 
 * ### Backend Lead - Jon Romero
 Day one - getting backend auth user/tweet(changing in the near future) working and connected to the front end
@@ -24,6 +24,6 @@ Day five - Final Touches/Presentation Day
 * ### Flex - Rahul Jain
 Day one - Login and signup modals
 Day two - Attraction show page 
-Day three -
-Day four -
-Day five -
+Day three - Modals for new/ edit Attraction form.
+Day four - As needed positioning 
+Day five - Final styling, Bug fixes
